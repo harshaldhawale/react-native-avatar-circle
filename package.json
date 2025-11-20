@@ -1,6 +1,6 @@
 {
   "name": "react-native-avatar-circle",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "simple user avatar component which shows user image or its initials",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
