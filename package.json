@@ -15,7 +15,17 @@
     "type": "git",
     "url": "git+https://github.com/harshaldhawale/react-native-avatar-circle.git"
   },
-  "keywords": [],
+  "keywords": [
+    "react-native",
+    "react-native-ui",
+    "avatar",
+    "user-avatar",
+    "user-profile",
+    "profile-picture",
+    "react-native-avatar",
+    "react-native-profile",
+    "react-native-avatar-circle"
+  ],
   "author": "Harshal Dhawale",
   "license": "MIT",
   "type": "commonjs",
@@ -31,5 +41,17 @@
   "peerDependencies": {
     "react": ">=18",
     "react-native": ">=0.72"
-  }
+  },
+  "contributors": [
+    {
+      "name": "Harshal Dhawale",
+      "email": "harshal.dhawale@gmail.com",
+      "url": "https://github.com/harshaldhawale"
+    },
+    {
+      "name": "React Native Lab",
+      "email": "reactnativelab95@gmail.com",
+      "url": "https://github.com/reactnativelab"
+    }
+  ]
 }
